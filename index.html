@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="theme-color" content="#0b5cab">
+  <meta name="description" content="Peter · -ed and -ing adjectives. How we feel, and what gives us these feelings.">
+  <title>Peter · -ed and -ing adjectives</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+</head>
+<body>
+  <div class="tricolor" aria-hidden="true"><span></span><span></span><span></span></div>
+  <a class="skip" href="#app">跳到內容</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand">
+        <h1><a href="#/">Peter · -ed and -ing adjectives</a></h1>
+        <p class="subtitle" lang="en">How we feel, and what gives us these feelings</p>
+        <p class="motto" lang="en">Choose carefully. Use each word once!</p>
+      </div>
+      <div class="header-tools">
+        <p class="score" id="score" aria-live="polite">計分 0 / 24</p>
+        <button type="button" id="teacher-toggle" data-action="teacher" aria-pressed="false">教師模式</button>
+      </div>
+    </div>
+    <div class="wrap">
+      <p class="banner" id="teacher-banner" hidden>教師模式已開啟。畫面上標明「範例／教師用」的是答案。尚未計分的題目，之後再答也不計分。</p>
+    </div>
+  </header>
+  <main id="app" class="wrap" tabindex="-1"></main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>堂上練習。計分只留在這一次開啟的頁面，重新整理後會重設。</p>
+    </div>
+  </footer>
+  <dialog id="confirm" aria-labelledby="confirm-text">
+    <form method="dialog">
+      <p id="confirm-text"></p>
+      <div class="dialog-actions">
+        <button type="submit" value="cancel">返回</button>
+        <button type="submit" value="ok" class="primary">確定</button>
+      </div>
+    </form>
+  </dialog>
+  <p id="live" class="visually-hidden" aria-live="polite"></p>
+  <noscript><p class="wrap">請啟用 JavaScript，才能使用這三關練習。</p></noscript>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
